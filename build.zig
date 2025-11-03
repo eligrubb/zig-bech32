@@ -21,7 +21,6 @@ pub fn build(b: *std.Build) !void {
     b.installArtifact(lib);
 
     const main_tests = b.addTest(.{
-        .version = version,
         .root_module = b.createModule(.{
             .root_source_file = b.path("bech32.zig"),
             .target = target,
